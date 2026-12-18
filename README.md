@@ -1,28 +1,35 @@
-## 👋 Hi, I'm Abhinav!
+# Hey, I'm Abhinav 👋
 
-I'm a 14-year-old aspiring full stack developer from India. I began my programming journey in 2024, and since then, I've been passionate about building projects and learning new technologies every day.
+I'm a developer from India interested in web development, cybersecurity, and networking.
 
-### 🚀 What I Know
+I enjoy building things, breaking things(legally, mostly) and experimenting with technologies which I like.
 
-- **Frontend:** HTML, CSS, JavaScript, React, Next.js
-- **Backend:** Node.js
-- **Database:** PostgreSQL, Prisma ORM
-- **Authentication:** NextAuth, Clerk
+### Tech
 
-### 🌟 Projects
+- **Languages:** JavaScript, Python
+- **Web:** React, Next.js, Node.js
+- **Databases:** PostgreSQL, Prisma
+- **Other:** ESP32, MicroPython, Burp Suite
 
-- **Spenlys** - My best project so far! It's a web app that helps users manage and analyze their expenses with a modern UI and secure authentication.
-[Try the App Now](https://spenlys.com)
-- **Mini-next-js** - A mini version of next js made with raw node.js, limited functionality, extremely lightweight. [See it here](https://github.com/Its-Abhinav-Jangid/mini-next-js)
+### Projects
 
-### 🧠 Interests & Achievements
+**[ESP32 Network Monitor](https://github.com/Its-Abhinav-Jangid/ESP32_Network_Monitor)**  
+A network monitoring project built with ESP32-S3 and MicroPython.
 
-- Programming 💻
-- Chess ♟️
-- 100+ LeetCode questions solved (and counting!) [Visit Profile](https://leetcode.com/u/Abhinav_Jangid/)
+**[CTF Engine](https://ctf-engine-neon.vercel.app/)**  
+A configurable in-memory database for CTF challenges, currently providing top-level REST API endpoints.
 
-I'm always looking for new challenges, open-source opportunities, and ways to improve my skills.
-<!---
-Its-Abhinav-Jangid/Its-Abhinav-Jangid is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+**[Mini Next.js](https://github.com/Its-Abhinav-Jangid/mini-next-js)**  
+A small implementation of some Next.js concepts using raw Node.js.
+
+### Problem Solving
+
+- [LeetCode](https://leetcode.com/u/Abhinav_Jangid/) – 117 problems solved, primarily in JavaScript.
+- 10.7K+ solution views on LeetCode.
+
+### Other interests
+
+- Web application security and vulnerability research.
+- Networking and hardware tinkering.
+- Chess.
+
